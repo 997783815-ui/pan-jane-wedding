@@ -1,0 +1,3 @@
+import type { Metadata } from "next"; import "./globals.css";
+export const metadata: Metadata = { title:"我们结婚啦｜潘得呈 & Janejira Mungnakhrong", description:"2027年1月12日，诚邀您见证我们的幸福时刻。", openGraph:{title:"我们结婚啦｜潘得呈 & Janejira Mungnakhrong",description:"2027年1月12日，诚邀您见证我们的幸福时刻。",images:["/og-wedding.jpg"],type:"website"} };
+export default function RootLayout({children}:{children:React.ReactNode}) { return <html lang="zh-CN"><body>{children}</body></html>; }
